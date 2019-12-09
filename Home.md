@@ -4,6 +4,8 @@ Welcome to the RG68-undermatf wiki!
 
 [3. Nedelja](https://github.com/MATF-RG19/RG68-undermatf/wiki/3.-Nedelja)
 
+[4. Nedelja](https://github.com/MATF-RG19/RG68-undermatf/wiki/4.-nedelja)
+
 
 
 
