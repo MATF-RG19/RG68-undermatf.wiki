@@ -10,7 +10,7 @@ Welcome to the RG68-undermatf wiki!
 
 [6. Nedelja](https://github.com/MATF-RG19/RG68-undermatf/wiki/6.-Nedelja)
 
-
+Video Projekta: [Link](https://raw.githubusercontent.com/MATF-RG19/RG68-undermatf/master/Screenshots/6.%20Nedelja.mp4)
 
 
 
