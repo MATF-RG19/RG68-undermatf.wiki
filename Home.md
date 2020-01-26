@@ -8,6 +8,8 @@ Welcome to the RG68-undermatf wiki!
 
 [5. Nedelja](https://github.com/MATF-RG19/RG68-undermatf/wiki/5.-Nedelja)
 
+[6. Nedelja](https://github.com/MATF-RG19/RG68-undermatf/wiki/6.-Nedelja)
+
 
 
 
